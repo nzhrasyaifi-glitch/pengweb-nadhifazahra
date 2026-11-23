@@ -369,7 +369,7 @@
         <section id="aplikasi">
             <h2>Tugas</h2>
 
-            <h3>1. CampusTask - Manajemen Tugas Kuliah</h3>
+            <h3>1. Pertemuan 6 – CampusTask dan Dokumentasi Penggunaan Teknologi</h3>
 
             <p>
                 CampusTask merupakan aplikasi web yang saya kembangkan
@@ -398,9 +398,7 @@
                 Repository GitHub
             </a>
 
-            <hr>
-
-            <h3>2. Dokumentasi Penggunaan Teknologi</h3>
+            <h4>Dokumentasi Penggunaan Teknologi</h4>
 
             <h4>Git dan GitHub</h4>
             <p>
@@ -467,6 +465,111 @@
                 dan siap digunakan. Dalam proyek ini, TypeScript dan Vite
                 membantu proses tersebut selama pengembangan dan build
                 aplikasi.
+            </p>
+
+            <hr>
+
+            <h3>2. Pertemuan 7 – Aplikasi Habit Tracker (Habitly)</h3>
+
+            <p>
+                Habitly merupakan aplikasi pencatat kebiasaan harian
+                yang dikembangkan menggunakan React, TypeScript, Vite,
+                dan CSS. Aplikasi ini membantu pengguna mencatat,
+                mengelola, dan memantau perkembangan kebiasaan sehari-hari
+                agar lebih konsisten dalam menjalankan rutinitas.
+            </p>
+
+            <p>
+                Melalui Habitly, pengguna dapat menambahkan kebiasaan baru,
+                melihat daftar kebiasaan, menandai kebiasaan yang telah
+                selesai, mencari kebiasaan, menghapus kebiasaan, serta
+                melihat perkembangan kebiasaan melalui bagian statistik.
+            </p>
+
+            <p>
+                <strong>Teknologi yang digunakan:</strong>
+                React, TypeScript, Vite, dan CSS.
+            </p>
+
+            <a class="tombol-aplikasi"
+               href="https://habitly-iota-three.vercel.app/"
+               target="_blank"
+               rel="noopener noreferrer">
+                Buka Aplikasi Habitly
+            </a>
+
+            <a class="tombol-aplikasi"
+               href="https://github.com/nzhrasyaifi-glitch/habitly"
+               target="_blank"
+               rel="noopener noreferrer">
+                Repository GitHub
+            </a>
+
+            <h4>Penjelasan Komponen React, Props, State, dan Event Handling</h4>
+
+            <p>
+                Dalam pengembangan Habitly, aplikasi dibagi menjadi beberapa
+                komponen React agar kode lebih terstruktur, mudah dipahami,
+                dan mudah dikelola. Komponen yang dibuat meliputi Sidebar,
+                Header, ProgressCard, HabitCard, HabitForm, dan HabitList.
+            </p>
+
+            <p>
+                <strong>1. Components:</strong>
+                Components merupakan bagian-bagian antarmuka aplikasi
+                yang dibuat secara terpisah. Setiap komponen memiliki
+                tugas masing-masing, seperti menampilkan navigasi,
+                informasi progres, daftar kebiasaan, dan formulir
+                untuk menambahkan kebiasaan baru.
+            </p>
+
+            <p>
+                <strong>2. Props:</strong>
+                Props digunakan untuk mengirimkan data dan fungsi
+                dari komponen induk ke komponen anak. Contohnya,
+                HabitList menerima data daftar kebiasaan serta
+                fungsi untuk mengubah status dan menghapus kebiasaan.
+                HabitCard juga menerima informasi kebiasaan yang
+                akan ditampilkan.
+            </p>
+
+            <p>
+                <strong>3. State:</strong>
+                State digunakan untuk menyimpan dan mengelola data
+                yang dapat berubah selama aplikasi berjalan.
+                Pada Habitly, state dikelola menggunakan useState,
+                misalnya untuk menyimpan daftar kebiasaan, halaman
+                yang sedang dibuka, serta kata kunci pencarian.
+                Ketika nilai state berubah, React akan memperbarui
+                tampilan aplikasi secara otomatis.
+            </p>
+
+            <p>
+                <strong>4. Event Handling:</strong>
+                Event Handling digunakan untuk menangani interaksi
+                pengguna dengan aplikasi. Contohnya adalah ketika
+                pengguna menambahkan kebiasaan baru, menandai
+                kebiasaan sebagai selesai, menghapus kebiasaan,
+                dan melakukan pencarian. Interaksi tersebut
+                dijalankan melalui fungsi yang dipanggil saat
+                suatu event terjadi.
+            </p>
+
+            <p>
+                <strong>5. List Rendering:</strong>
+                List Rendering digunakan untuk menampilkan beberapa
+                data dalam bentuk daftar. Pada Habitly, fungsi map()
+                digunakan untuk menampilkan setiap kebiasaan
+                berdasarkan data yang tersimpan.
+            </p>
+
+            <p>
+                <strong>6. Conditional Rendering:</strong>
+                Conditional Rendering digunakan untuk menampilkan
+                komponen atau konten berdasarkan kondisi tertentu.
+                Pada Habitly, konsep ini digunakan untuk menampilkan
+                halaman sesuai menu yang dipilih pengguna dan
+                menyesuaikan tampilan berdasarkan status kebiasaan.
             </p>
         </section>
     </main>

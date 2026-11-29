@@ -8,7 +8,6 @@
     <title>Profil Diri - Nadhifa Zahra Syaifi</title>
     <meta name="description" content="Halaman profil diri Nadhifa Zahra Syaifi, mahasiswa S1 Teknik Informatika UIN Sunan Gunung Djati Bandung.">
 
-    <!-- Open Graph Metadata -->
     <meta property="og:title" content="Profil Diri - Nadhifa Zahra Syaifi">
     <meta property="og:description" content="Profil diri, biodata, daftar mata kuliah, dan tugas Nadhifa Zahra Syaifi.">
     <meta property="og:image" content="foto-profil.jpg">
@@ -266,7 +265,6 @@
                         <td>5</td>
                         <td>Rabu, 07:00–09:30</td>
                     </tr>
-
                     <tr>
                         <td>2</td>
                         <td>20100470501026</td>
@@ -276,7 +274,6 @@
                         <td>5</td>
                         <td>Kamis, 09:30–12:00</td>
                     </tr>
-
                     <tr>
                         <td>3</td>
                         <td>20100470501030</td>
@@ -286,7 +283,6 @@
                         <td>5</td>
                         <td>Kamis, 12:40–15:10</td>
                     </tr>
-
                     <tr>
                         <td>4</td>
                         <td>20100470501032</td>
@@ -296,7 +292,6 @@
                         <td>5</td>
                         <td>Jumat, 12:40–15:10</td>
                     </tr>
-
                     <tr>
                         <td>5</td>
                         <td>20100470501033</td>
@@ -306,7 +301,6 @@
                         <td>5</td>
                         <td>Jumat, 12:40–15:10</td>
                     </tr>
-
                     <tr>
                         <td>6</td>
                         <td>20100470501034</td>
@@ -316,7 +310,6 @@
                         <td>5</td>
                         <td>Senin, 12:40–15:10</td>
                     </tr>
-
                     <tr>
                         <td>7</td>
                         <td>20100470501028</td>
@@ -326,7 +319,6 @@
                         <td>5</td>
                         <td>Selasa, 12:40–15:10</td>
                     </tr>
-
                     <tr>
                         <td>8</td>
                         <td>20100470503005</td>
@@ -570,6 +562,117 @@
                 Pada Habitly, konsep ini digunakan untuk menampilkan
                 halaman sesuai menu yang dipilih pengguna dan
                 menyesuaikan tampilan berdasarkan status kebiasaan.
+            </p>
+
+            <hr>
+
+            <h3>3. Pertemuan 8 – Aplikasi Katalog Film (CineHub)</h3>
+
+            <p>
+                CineHub merupakan aplikasi katalog film berbasis web
+                yang dikembangkan menggunakan React, TypeScript, Vite,
+                dan CSS. Aplikasi ini memungkinkan pengguna menjelajahi
+                berbagai film dari beberapa negara, mencari film,
+                menyaring berdasarkan negara dan genre, serta mengurutkan
+                daftar film berdasarkan rating, tahun, dan nama.
+            </p>
+
+            <p>
+                Pengguna juga dapat melihat informasi detail film,
+                menyimpan film ke daftar favorit, serta membuat catatan
+                film pribadi. Aplikasi ini dilengkapi dengan fitur
+                pencarian, filter, sorting, pagination, dan penyimpanan
+                data menggunakan localStorage.
+            </p>
+
+            <p>
+                <strong>Teknologi yang digunakan:</strong>
+                React, TypeScript, React Router, Vite, Context API,
+                Fetch API, dan CSS.
+            </p>
+
+            <a class="tombol-aplikasi"
+               href="https://cinehub-nadhifazahra.vercel.app/"
+               target="_blank"
+               rel="noopener noreferrer">
+                Buka Aplikasi CineHub
+            </a>
+
+            <a class="tombol-aplikasi"
+               href="https://github.com/nzhrasyaifi-glitch/Cinehub"
+               target="_blank"
+               rel="noopener noreferrer">
+                Repository GitHub
+            </a>
+
+            <h4>Penjelasan Routing, State Management, API, dan Struktur Aplikasi</h4>
+
+            <p>
+                <strong>1. React Router:</strong>
+                React Router digunakan untuk mengatur perpindahan
+                halaman dalam aplikasi tanpa melakukan reload penuh.
+                CineHub memiliki halaman Beranda, Katalog, Detail Film,
+                Favorit, dan Catatan. Dynamic route digunakan pada
+                halaman detail film melalui parameter ID, sedangkan
+                nested route digunakan untuk menampilkan halaman
+                di dalam layout utama.
+            </p>
+
+            <p>
+                <strong>2. State Management:</strong>
+                Pengelolaan state menggunakan beberapa jenis state.
+                Local state digunakan untuk mengatur kondisi komponen,
+                global state menggunakan Context API untuk mengelola
+                daftar film favorit, server state digunakan untuk
+                mengelola data film dari API, URL state digunakan
+                untuk menyimpan pencarian dan filter pada URL,
+                sedangkan form state digunakan untuk mengelola
+                input catatan film.
+            </p>
+
+            <p>
+                <strong>3. Data Fetching dan API:</strong>
+                CineHub mengambil data film dari public API
+                menggunakan Fetch API. Proses pengambilan data
+                dipisahkan ke dalam folder services. Aplikasi juga
+                menyediakan tampilan loading, pesan error, dan
+                empty state untuk menangani kondisi pengambilan
+                data yang berbeda.
+            </p>
+
+            <p>
+                <strong>4. Custom Hooks:</strong>
+                Custom hook useMovies digunakan untuk mengelola
+                proses pengambilan data film dari API. Hook ini
+                mengatur data film, status loading, error, dan
+                fungsi untuk memuat ulang data.
+            </p>
+
+            <p>
+                <strong>5. Components:</strong>
+                Aplikasi menggunakan komponen yang dapat digunakan
+                kembali, seperti Navbar, MovieCard, SearchBar,
+                Pagination, dan Feedback. Penggunaan komponen
+                membantu membuat kode lebih terstruktur dan
+                mengurangi pengulangan kode.
+            </p>
+
+            <p>
+                <strong>6. Form dan Validasi:</strong>
+                Form digunakan untuk menambahkan catatan film.
+                Input dikelola menggunakan controlled components
+                dan dilengkapi validasi agar kolom wajib diisi.
+                Catatan dapat ditambahkan, dihapus, dan disimpan
+                menggunakan localStorage.
+            </p>
+
+            <p>
+                <strong>7. Struktur Folder:</strong>
+                Kode aplikasi dipisahkan ke dalam folder components,
+                pages, hooks, services, context, dan types.
+                Pemisahan ini diterapkan agar tampilan, logika
+                aplikasi, dan akses API lebih terorganisasi
+                serta mudah dikembangkan.
             </p>
         </section>
     </main>
